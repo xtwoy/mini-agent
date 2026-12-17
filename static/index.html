@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiniAgent · 运行工作台</title>
+<link rel="stylesheet" href="/style.css">
+<body>
+<header><b><svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="10" fill="#193d34"/><path d="M7 20L12 11L18 21L25 10" fill="none" stroke="#c9f78d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg> MiniAgent</b><span id="mode">连接中</span><select aria-label="切换本地身份" id="profile"><option>A · 本地用户</option><option>B · 本地用户</option></select></header>
+<main>
+<nav><button id="new">＋　新建会话</button><small>我的会话</small><div id="sessions"></div></nav>
+<section>
+<div class="heading"><strong id="title">新会话</strong><button id="inspect">运行详情</button></div>
+<div id="chat"></div>
+<footer>
+<form><textarea maxlength="2000" placeholder="输入消息，Shift + Enter 换行" aria-label="输入消息"></textarea><button id="send" aria-label="发送">↑</button></form>
+<div id="notice" role="status"></div>
+</footer>
+</section>
+<aside>
+<div class="heading">运行详情<button id="close">关闭</button></div>
+<div id="tabs"><button>执行轨迹</button><button>上下文</button><button>待办</button></div>
+<div id="panel"></div>
+</aside>
+</main>
+<script src="/app.js"></script>
+</body></html>

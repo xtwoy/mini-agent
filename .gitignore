@@ -1,0 +1,11 @@
+.env*
+!.env.example
+*.db*
+*.sqlite*
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.coverage*
+*.egg-info/
+dist/
